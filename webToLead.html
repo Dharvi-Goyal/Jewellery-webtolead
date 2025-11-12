@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Jewellery Inquiry Form</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        width: 700px;      /* <-- Fixed width for desktop */
+        margin: 50px auto; /* Centering on desktop */
+        background: #ffffff;
+        padding: 30px 40px;
+        border-radius: 12px;
+        box-shadow: 0px 8px 15px rgba(0,0,0,0.15);
+    }
+
+    h2 {
+        text-align: center;
+        color: #b8860b;
+        margin-bottom: 25px;
+        font-size: 28px;
+    }
+
+    label {
+        display: block;
+        font-size: 15px;
+        margin-top: 12px;
+        color: #333;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        padding: 10px;
+        font-size: 15px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        margin-top: 5px;
+    }
+
+    textarea {
+        height: 85px;
+    }
+
+    button {
+        width: 100%;
+        background: #b8860b;
+        border: none;
+        padding: 12px;
+        color: white;
+        font-size: 18px;
+        margin-top: 22px;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #9a7009;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>✨ Jewellery Inquiry ✨</h2>
+
+    <form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00DdL00000eYzIA" method="POST">
+
+        <input type="hidden" name="oid" value="00DdL00000eYzIA">
+        <input type="hidden" name="retURL" value="https://google.com">
+
+        <!-- Uncomment for debugging -->
+        <!-- <input type="hidden" name="debug" value="1"> -->
+        <!-- <input type="hidden" name="debugEmail" value="your-email@domain.com"> -->
+
+        <label>First Name</label>
+        <input id="first_name" name="first_name" maxlength="40" type="text" required>
+
+        <label>Last Name</label>
+        <input id="last_name" name="last_name" maxlength="80" type="text" required>
+
+        <label>Email</label>
+        <input id="email" name="email" maxlength="80" type="email" required>
+
+        <label>Phone</label>
+        <input id="phone" name="phone" maxlength="40" type="tel">
+
+        <label>City</label>
+        <input id="city" name="city" maxlength="40" type="text">
+
+        <label>Interested Product Family</label>
+        <select id="00NdL00001fZLkb" name="00NdL00001fZLkb">
+            <option value="">--Select--</option>
+            <option value="Bracelet">Bracelet</option>
+            <option value="Earrings">Earrings</option>
+            <option value="Necklace">Necklace</option>
+            <option value="Ring">Ring</option>
+            <option value="Watch">Watch</option>
+        </select>
+
+        <label>Interested Metal</label>
+        <select id="00NdL00001fZLUU" name="00NdL00001fZLUU">
+            <option value="">--Select--</option>
+            <option value="Gold">Gold</option>
+            <option value="Platinum">Platinum</option>
+            <option value="Rose Gold">Rose Gold</option>
+            <option value="Silver">Silver</option>
+        </select>
+
+        <label>Interested Gems</label>
+        <select id="00NdL00001fZKW1" name="00NdL00001fZKW1">
+            <option value="">--Select--</option>
+            <option value="Diamond">Diamond</option>
+            <option value="Ruby">Ruby</option>
+            <option value="Sapphire">Sapphire</option>
+            <option value="Emerald">Emerald</option>
+            <option value="None">None</option>
+        </select>
+
+        <label>Description / Custom Request</label>
+        <textarea name="description"></textarea>
+
+        <button type="submit">Submit Inquiry</button>
+
+    </form>
+</div>
+
+</body>
+</html>
